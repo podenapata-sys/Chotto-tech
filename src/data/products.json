@@ -1,0 +1,865 @@
+{
+  "_comment": "SAMPLE DATA. All 12 products, prices, specs, descriptions and 3D models are placeholders. Replace them with the client's real catalogue before launch. See README.md.",
+  "products": [
+    {
+      "slug": "lifebuoy-safety-line",
+      "name_en": "Lifebuoy with safety line",
+      "name_bn": "সেফটি লাইনসহ লাইফবয়",
+      "category": "safety",
+      "price_bdt": 3600,
+      "unit": "piece",
+      "sizes": [
+        {
+          "label": "600 mm",
+          "price_bdt": 3600,
+          "scale": 0.82
+        },
+        {
+          "label": "750 mm",
+          "price_bdt": 4400,
+          "scale": 1
+        }
+      ],
+      "colours": [
+        {
+          "label": "Orange",
+          "label_bn": "কমলা",
+          "hex": "#ff5a1f",
+          "materialName": "Body"
+        },
+        {
+          "label": "Red",
+          "label_bn": "লাল",
+          "hex": "#c4161c",
+          "materialName": "Body"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Diameter",
+          "label_bn": "ব্যাস",
+          "value": "600 mm / 750 mm"
+        },
+        {
+          "label": "Shell",
+          "label_bn": "খোলস",
+          "value": "UV-resistant plastic"
+        },
+        {
+          "label": "Fill",
+          "label_bn": "ভেতরের উপাদান",
+          "value": "Foam"
+        },
+        {
+          "label": "Line",
+          "label_bn": "লাইন",
+          "value": "Polypropylene"
+        }
+      ],
+      "description_en": "A foam-filled ring for the rail, the gangway and the jetty. Four wide reflective straps show up under a torch, and the line runs all the way round.",
+      "description_bn": "রেলিং, গ্যাংওয়ে ও জেটির জন্য ফোম ভরা রিং। চারটি চওড়া রিফ্লেক্টিভ স্ট্র্যাপ টর্চের আলোয় স্পষ্ট দেখা যায়, আর লাইনটি পুরো রিং ঘিরে থাকে।",
+      "images": [
+        "/products/lifebuoy-safety-line.webp"
+      ],
+      "model": "/models/lifebuoy-safety-line.glb",
+      "hotspots": [
+        {
+          "label_en": "Reflective strap",
+          "label_bn": "রিফ্লেক্টিভ স্ট্র্যাপ",
+          "position": [
+            0.209,
+            0.629,
+            0.055
+          ],
+          "normal": [
+            0.2,
+            0.2,
+            1
+          ]
+        },
+        {
+          "label_en": "Safety line",
+          "label_bn": "সেফটি লাইন",
+          "position": [
+            -0.417,
+            0.42,
+            0
+          ],
+          "normal": [
+            -0.8,
+            0,
+            0.6
+          ]
+        },
+        {
+          "label_en": "Foam-filled shell",
+          "label_bn": "ফোম ভরা খোলস",
+          "position": [
+            0,
+            0.125,
+            0.054
+          ],
+          "normal": [
+            0,
+            -0.2,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "foam-life-jacket",
+      "name_en": "Foam life jacket",
+      "name_bn": "ফোম লাইফ জ্যাকেট",
+      "category": "safety",
+      "price_bdt": 1950,
+      "unit": "piece",
+      "sizes": [],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Polyester shell, foam inserts"
+        },
+        {
+          "label": "Fit",
+          "label_bn": "মাপ",
+          "value": "Adult, over 43 kg"
+        },
+        {
+          "label": "Reflective bands",
+          "label_bn": "রিফ্লেক্টিভ ব্যান্ড",
+          "value": "2"
+        },
+        {
+          "label": "Closure",
+          "label_bn": "আটকানোর ব্যবস্থা",
+          "value": "Buckle and waist strap"
+        }
+      ],
+      "description_en": "Block-foam jacket with two webbing belts, side buckles, reflective tape and a whistle. One adult size.",
+      "description_bn": "দুটি ওয়েবিং বেল্ট, বাকল, রিফ্লেক্টিভ টেপ ও হুইসেলসহ ব্লক ফোমের জ্যাকেট। প্রাপ্তবয়স্কদের এক সাইজ।",
+      "images": [
+        "/products/foam-life-jacket.webp"
+      ],
+      "model": "/models/foam-life-jacket.glb",
+      "hotspots": [
+        {
+          "label_en": "Whistle",
+          "label_bn": "হুইসেল",
+          "position": [
+            0.12,
+            0.35,
+            0.153
+          ],
+          "normal": [
+            0.2,
+            0,
+            1
+          ]
+        },
+        {
+          "label_en": "Belt buckle",
+          "label_bn": "বেল্টের বাকল",
+          "position": [
+            0,
+            0.12,
+            0.15
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "label_en": "Reflective tape",
+          "label_bn": "রিফ্লেক্টিভ টেপ",
+          "position": [
+            -0.12,
+            0.432,
+            0.138
+          ],
+          "normal": [
+            -0.2,
+            0,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "mooring-rope-8-strand",
+      "name_en": "Mooring rope, 8-strand",
+      "name_bn": "মুরিং রশি, ৮-স্ট্র্যান্ড",
+      "category": "deck-mooring",
+      "price_bdt": 235,
+      "unit": "metre",
+      "sizes": [],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Diameter",
+          "label_bn": "ব্যাস",
+          "value": "40 mm"
+        },
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Polypropylene"
+        },
+        {
+          "label": "Construction",
+          "label_bn": "গঠন",
+          "value": "8-strand plaited"
+        },
+        {
+          "label": "Sold by",
+          "label_bn": "বিক্রির একক",
+          "value": "Metre"
+        }
+      ],
+      "description_en": "Floating polypropylene rope, 40 mm thick. Tell us the length and we cut it from the drum.",
+      "description_bn": "৪০ মিমি মোটা ভাসমান পলিপ্রোপিলিন রশি। কত মিটার লাগবে বলুন, আমরা ড্রাম থেকে কেটে দেব।",
+      "images": [
+        "/products/mooring-rope-8-strand.webp"
+      ],
+      "model": "/models/mooring-rope-8-strand.glb",
+      "hotspots": [
+        {
+          "label_en": "Cut to your length",
+          "label_bn": "আপনার মাপে কাটা",
+          "position": [
+            0,
+            0.15,
+            0.21
+          ],
+          "normal": [
+            0,
+            1,
+            0.5
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "bow-shackle-screw-pin",
+      "name_en": "Bow shackle, screw pin",
+      "name_bn": "বো শ্যাকল, স্ক্রু পিন",
+      "category": "deck-mooring",
+      "price_bdt": 650,
+      "unit": "piece",
+      "sizes": [
+        {
+          "label": "16 mm",
+          "price_bdt": 650,
+          "scale": 0.85
+        },
+        {
+          "label": "22 mm",
+          "price_bdt": 980,
+          "scale": 1
+        },
+        {
+          "label": "32 mm",
+          "price_bdt": 1950,
+          "scale": 1.2
+        }
+      ],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Forged steel"
+        },
+        {
+          "label": "Finish",
+          "label_bn": "ফিনিশ",
+          "value": "Hot-dip galvanised"
+        },
+        {
+          "label": "Pin",
+          "label_bn": "পিন",
+          "value": "Screw pin"
+        }
+      ],
+      "description_en": "Galvanised steel shackle for lashing, towing and lifting gear. Ask us for the load certificate before you lift with it.",
+      "description_bn": "লাশিং, টোয়িং ও লিফটিংয়ের জন্য গ্যালভানাইজড স্টিলের শ্যাকল। ভার তোলার আগে লোড সার্টিফিকেট চেয়ে নিন।",
+      "images": [
+        "/products/bow-shackle-screw-pin.webp"
+      ],
+      "model": "/models/bow-shackle-screw-pin.glb",
+      "hotspots": [
+        {
+          "label_en": "Screw pin",
+          "label_bn": "স্ক্রু পিন",
+          "position": [
+            0,
+            0.0195,
+            0.012
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "label_en": "Galvanised bow",
+          "label_bn": "গ্যালভানাইজড বো",
+          "position": [
+            -0.03,
+            0.118,
+            0.01
+          ],
+          "normal": [
+            -0.4,
+            0.3,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "fuel-filter-element",
+      "name_en": "Fuel filter element",
+      "name_bn": "ফুয়েল ফিল্টার এলিমেন্ট",
+      "category": "engine-spares",
+      "price_bdt": 1450,
+      "unit": "piece",
+      "sizes": [],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Filtration",
+          "label_bn": "ফিল্টারেশন",
+          "value": "10 micron"
+        },
+        {
+          "label": "Height",
+          "label_bn": "উচ্চতা",
+          "value": "180 mm"
+        },
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Pleated paper, steel caps"
+        }
+      ],
+      "description_en": "Replacement element for marine diesel fuel filters. Send the engine model or the old part number, and we match it.",
+      "description_bn": "মেরিন ডিজেল ফুয়েল ফিল্টারের রিপ্লেসমেন্ট এলিমেন্ট। ইঞ্জিনের মডেল বা পুরোনো পার্ট নম্বর পাঠান, আমরা মিলিয়ে দেব।",
+      "images": [
+        "/products/fuel-filter-element.webp"
+      ],
+      "model": "/models/fuel-filter-element.glb",
+      "hotspots": [
+        {
+          "label_en": "Pleated paper",
+          "label_bn": "ভাঁজ করা পেপার",
+          "position": [
+            0,
+            0.09,
+            0.044
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "label_en": "Rubber seal",
+          "label_bn": "রাবার সিল",
+          "position": [
+            0,
+            0.187,
+            0.018
+          ],
+          "normal": [
+            0,
+            1,
+            0.6
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "gasket-sheet-non-asbestos",
+      "name_en": "Gasket sheet, non-asbestos",
+      "name_bn": "গ্যাসকেট শিট, অ্যাসবেস্টসমুক্ত",
+      "category": "engine-spares",
+      "price_bdt": 1200,
+      "unit": "sheet",
+      "sizes": [
+        {
+          "label": "1.5 mm",
+          "price_bdt": 1200,
+          "scale": 1
+        },
+        {
+          "label": "3 mm",
+          "price_bdt": 2100,
+          "scale": 1
+        }
+      ],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Sheet size",
+          "label_bn": "শিটের মাপ",
+          "value": "1000 × 1000 mm"
+        },
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Aramid fibre, NBR binder"
+        }
+      ],
+      "description_en": "Compressed fibre sheet for pump, pipe and flange gaskets. Cuts cleanly with a knife or a punch.",
+      "description_bn": "পাম্প, পাইপ ও ফ্ল্যাঞ্জ গ্যাসকেটের জন্য কম্প্রেসড ফাইবার শিট। ছুরি বা পাঞ্চ দিয়ে সহজে কাটা যায়।",
+      "images": [
+        "/products/gasket-sheet-non-asbestos.webp"
+      ],
+      "model": "/models/gasket-sheet-non-asbestos.glb",
+      "hotspots": [
+        {
+          "label_en": "Cut any flange size",
+          "label_bn": "যেকোনো মাপে কাটা যায়",
+          "position": [
+            -0.055,
+            0.27,
+            0.0
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "led-deck-floodlight",
+      "name_en": "LED deck floodlight",
+      "name_bn": "LED ডেক ফ্লাডলাইট",
+      "category": "electrical",
+      "price_bdt": 1650,
+      "unit": "piece",
+      "sizes": [
+        {
+          "label": "24 V DC",
+          "price_bdt": 1650,
+          "scale": 1
+        },
+        {
+          "label": "220 V AC",
+          "price_bdt": 1750,
+          "scale": 1
+        }
+      ],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Power",
+          "label_bn": "পাওয়ার",
+          "value": "30 W LED"
+        },
+        {
+          "label": "Voltage",
+          "label_bn": "ভোল্টেজ",
+          "value": "24 V DC / 220 V AC"
+        },
+        {
+          "label": "Protection",
+          "label_bn": "সুরক্ষা",
+          "value": "IP67"
+        }
+      ],
+      "description_en": "Sealed floodlight on a tilting steel bracket, for decks, gangways and cargo work at night.",
+      "description_bn": "স্টিলের ব্র্যাকেটে সিল করা ফ্লাডলাইট, ঘোরানো যায়। রাতে ডেক, গ্যাংওয়ে ও কার্গোর কাজের জন্য।",
+      "images": [
+        "/products/led-deck-floodlight.webp"
+      ],
+      "model": "/models/led-deck-floodlight.glb",
+      "hotspots": [
+        {
+          "label_en": "LED panel",
+          "label_bn": "LED প্যানেল",
+          "position": [
+            0,
+            0.17,
+            0.03
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "label_en": "Tilting bracket",
+          "label_bn": "ঘোরানো ব্র্যাকেট",
+          "position": [
+            0.135,
+            0.08,
+            0.018
+          ],
+          "normal": [
+            0.7,
+            0,
+            0.7
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "dry-powder-extinguisher-6kg",
+      "name_en": "Dry powder extinguisher, 6 kg",
+      "name_bn": "ড্রাই পাউডার এক্সটিংগুইশার, ৬ কেজি",
+      "category": "fire-fighting",
+      "price_bdt": 3100,
+      "unit": "piece",
+      "sizes": [],
+      "colours": [
+        {
+          "label": "Signal red",
+          "label_bn": "সিগন্যাল লাল",
+          "hex": "#c4161c",
+          "materialName": "Body"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Agent",
+          "label_bn": "এজেন্ট",
+          "value": "ABC dry powder, 6 kg"
+        },
+        {
+          "label": "Fire classes",
+          "label_bn": "আগুনের শ্রেণি",
+          "value": "A, B, C"
+        },
+        {
+          "label": "Body",
+          "label_bn": "বডি",
+          "value": "Steel, powder coated"
+        }
+      ],
+      "description_en": "Six kilos of ABC powder in a steel cylinder, with a pressure gauge you can read from the front. For galleys, engine rooms and corridors.",
+      "description_bn": "স্টিলের সিলিন্ডারে ছয় কেজি ABC পাউডার, সামনে থেকেই প্রেশার গেজ পড়া যায়। গ্যালি, ইঞ্জিন রুম ও করিডোরের জন্য।",
+      "images": [
+        "/products/dry-powder-extinguisher-6kg.webp"
+      ],
+      "model": "/models/dry-powder-extinguisher-6kg.glb",
+      "hotspots": [
+        {
+          "label_en": "Pressure gauge",
+          "label_bn": "প্রেশার গেজ",
+          "position": [
+            0,
+            0.482,
+            0.034
+          ],
+          "normal": [
+            0,
+            0.1,
+            1
+          ]
+        },
+        {
+          "label_en": "Safety pin",
+          "label_bn": "সেফটি পিন",
+          "position": [
+            -0.004,
+            0.501,
+            0.046
+          ],
+          "normal": [
+            -0.3,
+            0.1,
+            1
+          ]
+        },
+        {
+          "label_en": "Hose",
+          "label_bn": "হোস",
+          "position": [
+            0.116,
+            0.36,
+            0
+          ],
+          "normal": [
+            0.4,
+            0,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "fire-hose-20m",
+      "name_en": "Fire hose, 20 m",
+      "name_bn": "ফায়ার হোস, ২০ মিটার",
+      "category": "fire-fighting",
+      "price_bdt": 4800,
+      "unit": "piece",
+      "sizes": [
+        {
+          "label": "45 mm",
+          "price_bdt": 4800,
+          "scale": 1
+        },
+        {
+          "label": "65 mm",
+          "price_bdt": 6400,
+          "scale": 1.1
+        }
+      ],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Bore",
+          "label_bn": "বোর",
+          "value": "45 mm / 65 mm"
+        },
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Synthetic jacket, rubber lining"
+        },
+        {
+          "label": "Couplings",
+          "label_bn": "কাপলিং",
+          "value": "Storz, fitted"
+        }
+      ],
+      "description_en": "Lay-flat fire hose with couplings fitted at both ends. Tell us the coupling type on board before you order.",
+      "description_bn": "দুই মাথায় কাপলিং লাগানো ফায়ার হোস। অর্ডারের আগে জাহাজের কাপলিংয়ের ধরন জানিয়ে দিন।",
+      "images": [
+        "/products/fire-hose-20m.webp"
+      ],
+      "model": "/models/fire-hose-20m.glb",
+      "hotspots": [
+        {
+          "label_en": "Brass coupling",
+          "label_bn": "পিতলের কাপলিং",
+          "position": [
+            0.13,
+            0.17,
+            0.034
+          ],
+          "normal": [
+            0.4,
+            0,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "deck-paint-20l",
+      "name_en": "Marine deck paint, 20 L",
+      "name_bn": "মেরিন ডেক পেইন্ট, ২০ লিটার",
+      "category": "paints",
+      "price_bdt": 9800,
+      "unit": "drum",
+      "sizes": [],
+      "colours": [
+        {
+          "label": "Deck green",
+          "label_bn": "ডেক সবুজ",
+          "hex": "#2f6b4f",
+          "materialName": "Body"
+        },
+        {
+          "label": "Oxide red",
+          "label_bn": "অক্সাইড লাল",
+          "hex": "#8c3a2b",
+          "materialName": "Body"
+        },
+        {
+          "label": "Light grey",
+          "label_bn": "হালকা ধূসর",
+          "hex": "#b9c2c8",
+          "materialName": "Body"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Pack",
+          "label_bn": "প্যাক",
+          "value": "20 litres"
+        },
+        {
+          "label": "Coverage",
+          "label_bn": "কভারেজ",
+          "value": "About 8 m² per litre"
+        },
+        {
+          "label": "Use",
+          "label_bn": "ব্যবহার",
+          "value": "Steel decks and superstructure"
+        }
+      ],
+      "description_en": "Hard-wearing marine enamel for steel decks. Stands up to salt water, sun and foot traffic.",
+      "description_bn": "স্টিলের ডেকের জন্য টেকসই মেরিন এনামেল। লোনা পানি, রোদ ও চলাচলে টিকে থাকে।",
+      "images": [
+        "/products/deck-paint-20l.webp"
+      ],
+      "model": "/models/deck-paint-20l.glb",
+      "hotspots": [
+        {
+          "label_en": "Paint colour",
+          "label_bn": "রঙের শেড",
+          "position": [
+            0,
+            0.225,
+            0.147
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "galley-stock-pot",
+      "name_en": "Galley stock pot, stainless",
+      "name_bn": "গ্যালি স্টক পট, স্টেইনলেস",
+      "category": "cabin-galley",
+      "price_bdt": 3200,
+      "unit": "piece",
+      "sizes": [
+        {
+          "label": "25 L",
+          "price_bdt": 3200,
+          "scale": 0.85
+        },
+        {
+          "label": "50 L",
+          "price_bdt": 5400,
+          "scale": 1
+        }
+      ],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Capacity",
+          "label_bn": "ধারণক্ষমতা",
+          "value": "25 L / 50 L"
+        },
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Stainless steel 201"
+        },
+        {
+          "label": "Base",
+          "label_bn": "তলা",
+          "value": "Flat, for electric ranges"
+        }
+      ],
+      "description_en": "Heavy stainless pot with a lid and riveted handles, for crew meals on electric or gas ranges.",
+      "description_bn": "ঢাকনা ও মজবুত হ্যান্ডেলসহ ভারী স্টেইনলেস হাঁড়ি, ইলেকট্রিক বা গ্যাসের চুলায় ক্রুদের রান্নার জন্য।",
+      "images": [
+        "/products/galley-stock-pot.webp"
+      ],
+      "model": "/models/galley-stock-pot.glb",
+      "hotspots": [
+        {
+          "label_en": "Close-fitting lid",
+          "label_bn": "আঁটসাঁট ঢাকনা",
+          "position": [
+            0,
+            0.43,
+            0.06
+          ],
+          "normal": [
+            0,
+            1,
+            0.6
+          ]
+        },
+        {
+          "label_en": "Riveted handle",
+          "label_bn": "মজবুত হ্যান্ডেল",
+          "position": [
+            0.247,
+            0.301,
+            0
+          ],
+          "normal": [
+            1,
+            0,
+            0.4
+          ]
+        }
+      ],
+      "is3D": true
+    },
+    {
+      "slug": "combination-spanner-set",
+      "name_en": "Combination spanner set",
+      "name_bn": "কম্বিনেশন স্প্যানার সেট",
+      "category": "tools",
+      "price_bdt": 2650,
+      "unit": "set",
+      "sizes": [],
+      "colours": [],
+      "specs": [
+        {
+          "label": "Pieces",
+          "label_bn": "সংখ্যা",
+          "value": "14"
+        },
+        {
+          "label": "Sizes",
+          "label_bn": "সাইজ",
+          "value": "8 to 24 mm"
+        },
+        {
+          "label": "Material",
+          "label_bn": "উপাদান",
+          "value": "Chrome vanadium steel"
+        }
+      ],
+      "description_en": "Fourteen open and ring spanners in a roll-up pouch, for engine room and deck maintenance.",
+      "description_bn": "রোল-আপ পাউচে চৌদ্দটি ওপেন ও রিং স্প্যানার, ইঞ্জিন রুম ও ডেকের কাজের জন্য।",
+      "images": [
+        "/products/combination-spanner-set.webp"
+      ],
+      "model": "/models/combination-spanner-set.glb",
+      "hotspots": [
+        {
+          "label_en": "Open and ring ends",
+          "label_bn": "ওপেন ও রিং মাথা",
+          "position": [
+            0.12,
+            0.29,
+            0.012
+          ],
+          "normal": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "is3D": true
+    }
+  ]
+}

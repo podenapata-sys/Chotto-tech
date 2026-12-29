@@ -1,0 +1,58 @@
+[
+  {
+    "slug": "safety",
+    "name_en": "Safety & life-saving",
+    "name_bn": "সেফটি ও জীবনরক্ষা",
+    "desc_en": "For the rail, the boat and the crew",
+    "desc_bn": "রেলিং, বোট ও ক্রুদের জন্য"
+  },
+  {
+    "slug": "deck-mooring",
+    "name_en": "Deck & mooring",
+    "name_bn": "ডেক ও মুরিং",
+    "desc_en": "To tie up, lash down and lift",
+    "desc_bn": "বাঁধা, লাশিং ও তোলার কাজে"
+  },
+  {
+    "slug": "engine-spares",
+    "name_en": "Engine spares",
+    "name_bn": "ইঞ্জিনের যন্ত্রাংশ",
+    "desc_en": "Filters, gaskets and wear parts",
+    "desc_bn": "ফিল্টার, গ্যাসকেট ও ক্ষয় হওয়া যন্ত্রাংশ"
+  },
+  {
+    "slug": "electrical",
+    "name_en": "Electrical",
+    "name_bn": "ইলেকট্রিক্যাল",
+    "desc_en": "Light and power on deck and below",
+    "desc_bn": "ডেকে ও নিচে আলো আর বিদ্যুৎ"
+  },
+  {
+    "slug": "fire-fighting",
+    "name_en": "Fire fighting",
+    "name_bn": "অগ্নিনির্বাপণ",
+    "desc_en": "Ready before the drill",
+    "desc_bn": "ড্রিলের আগেই প্রস্তুত"
+  },
+  {
+    "slug": "paints",
+    "name_en": "Paints & chemicals",
+    "name_bn": "রং ও কেমিক্যাল",
+    "desc_en": "Coatings for steel at sea",
+    "desc_bn": "সমুদ্রে থাকা স্টিলের রং"
+  },
+  {
+    "slug": "cabin-galley",
+    "name_en": "Cabin & galley",
+    "name_bn": "কেবিন ও গ্যালি",
+    "desc_en": "For meals, bunks and mess rooms",
+    "desc_bn": "খাবার, বাংক ও মেস রুমের জন্য"
+  },
+  {
+    "slug": "tools",
+    "name_en": "Tools & hardware",
+    "name_bn": "টুলস ও হার্ডওয়্যার",
+    "desc_en": "For the engine room bench",
+    "desc_bn": "ইঞ্জিন রুমের কাজের টেবিলের জন্য"
+  }
+]
