@@ -19,25 +19,6 @@ export type Anchor = keyof typeof ANCHORS
 export interface StoryFrame { p: number; dt: number; since: number; point: (a: Anchor) => { x: number; y: number } }
 interface Props { section: RefObject<HTMLElement | null>; active: boolean; still: boolean; onReady: () => void; onFrame: (f: StoryFrame) => void }
 
-/** Water ripples and passing light, drawn behind everything. Colours are screen colours, so they match the page. */
-const backdrop = {
-  vertexShader: 'varying vec2 v; void main(){ v = position.xy; gl_Position = vec4(position.xy, 1., 1.); }',
-  fragmentShader: `
-    varying vec2 v; uniform float t, p, aspect, cy, spread;
-    float n(vec2 q){ return sin(q.x*1.7+sin(q.y*2.1+t*.13))*sin(q.y*1.3-t*.11); }
-    void main(){
-      vec2 q = vec2(v.x*aspect, v.y - cy)*.5; float r = length(q) + n(q*3.)*.035;
-      vec3 c = mix(vec3(.047,.208,.322), vec3(.027,.137,.22), smoothstep(.0,.95,length(q*vec2(.8,1.))));
-      float w = pow(.5+.5*sin(25.*r-.7*t), 3.) * smoothstep(.13,.34,r) * (1.-smoothstep(.62,1.22,r));
-      w *= (.45+.55*abs(q.x)/(length(q)+.001)) * (1.-smoothstep(.08,.2,p)*.72) * smoothstep(r-.25, r, spread*1.4);
-      c += w*vec3(.03,.105,.15);
-      for (int i=0;i<4;i++){ float f=float(i), k=fract(t/9.+f*.27); float y=q.y-(.32-f*.2)-.16*sin(q.x*1.3+f*1.9);
-        float head=mix(-1.6,1.6,k); float tail=smoothstep(head-.9,head,q.x)*(1.-smoothstep(head,head+.02,q.x));
-        for (int j=0;j<3;j++) c += tail*exp(-abs(y+float(j)*.012)*900.)*vec3(.5,.27,.16)*.5; }
-      gl_FragColor = vec4(c + (fract(sin(dot(gl_FragCoord.xy, vec2(12.9898,78.233)))*43758.5453)-.5)*.012, 1.);
-    }`,
-}
-
 function useModel(name: string) {
   const { scene } = useGLTF(url(name), '/draco/')
   return useMemo(() => {
@@ -53,21 +34,11 @@ function Scene({ section, active, still, onReady, onFrame }: Props) {
   const ext = useModel('dry-powder-extinguisher-6kg')
   const lamp = useModel('led-deck-floodlight')
   const shackle = useModel('bow-shackle-screw-pin')
-  const refs = { chest: useRef<THREE.Group>(null), ext: useRef<THREE.Group>(null), extIn: useRef<THREE.Group>(null), lamp: useRef<THREE.Group>(null), shackle: useRef<THREE.Group>(null), glow: useRef<THREE.Sprite>(null), lean: useRef<THREE.Group>(null) }
+  const refs = { chest: useRef<THREE.Group>(null), ext: useRef<THREE.Group>(null), extIn: useRef<THREE.Group>(null), lamp: useRef<THREE.Group>(null), shackle: useRef<THREE.Group>(null), lean: useRef<THREE.Group>(null) }
   const node = useMemo(() => {
     const get = (m: THREE.Object3D, n: string) => m.getObjectByName(n) ?? new THREE.Object3D()
     return { Lid: get(chest.model, 'Lid'), Body: get(ext.model, 'Body'), Head: get(ext.model, 'Head'), Core: get(ext.model, 'Core') }
   }, [chest, ext])
-  const uniforms = useMemo(() => ({ t: { value: 0 }, p: { value: 0 }, aspect: { value: 1 }, cy: { value: 0 }, spread: { value: 0 } }), [])
-  const glowMap = useMemo(() => {
-    const c = document.createElement('canvas')
-    c.width = c.height = 128
-    const g = c.getContext('2d')!
-    const grad = g.createRadialGradient(64, 64, 0, 64, 64, 64)
-    grad.addColorStop(0, 'rgba(255,214,170,1)'); grad.addColorStop(0.25, 'rgba(255,140,80,.55)'); grad.addColorStop(1, 'rgba(255,90,31,0)')
-    g.fillStyle = grad; g.fillRect(0, 0, 128, 128)
-    return new THREE.CanvasTexture(c)
-  }, [])
   const state = useRef({ p: -1, time: 0, since: 0, px: 0, py: 0 })
   const pointer = useRef({ x: 0, y: 0 })
   const tmp = useMemo(() => ({ a: new THREE.Vector3(), b: new THREE.Vector3(), tilt: new THREE.Euler(TILT, 0, 0), out: new THREE.Vector3(0, -Math.sin(TILT), Math.cos(TILT)) }), [])
@@ -86,8 +57,8 @@ function Scene({ section, active, still, onReady, onFrame }: Props) {
   useFrame((_, delta) => {
     const s = state.current
     const el = section.current
-    const { chest: gChest, ext: gExt, extIn, lamp: gLamp, shackle: gShackle, glow, lean } = refs
-    if (!el || !gChest.current || !gExt.current || !extIn.current || !gLamp.current || !gShackle.current || !glow.current || !lean.current) return
+    const { chest: gChest, ext: gExt, extIn, lamp: gLamp, shackle: gShackle, lean } = refs
+    if (!el || !gChest.current || !gExt.current || !extIn.current || !gLamp.current || !gShackle.current || !lean.current) return
     const dt = Math.min(delta, 0.05)
     s.time += dt
     s.since = still ? 99 : s.since + dt
@@ -142,15 +113,7 @@ function Scene({ section, active, still, onReady, onFrame }: Props) {
     node.Core.position.y = open * 0.375 + breathe * 0.6
     const centre = mix(EXT_H / 2, 0.468, hero.head(p)) + open * 0.21
     extIn.current.position.set(-0.012, -centre, 0)
-    glow.current.position.set(0, 0.43, 0)
-    glow.current.scale.setScalar(0.5)
-    glow.current.material.opacity = open * (0.8 + 0.1 * Math.sin(t * 2))
 
-    uniforms.t.value = t
-    uniforms.p.value = p
-    uniforms.aspect.value = size.width / size.height
-    uniforms.cy.value = set === STORY.tall ? 0.25 : 0
-    uniforms.spread.value = still ? 2 : clamp01((s.since - 0.6) / 1.6) * 1.2
 
     lean.current.updateMatrixWorld(true)
     onFrame({
@@ -166,17 +129,12 @@ function Scene({ section, active, still, onReady, onFrame }: Props) {
 
   return (
     <>
-      <mesh renderOrder={-10} frustumCulled={false}>
-        <planeGeometry args={[2, 2]} />
-        <shaderMaterial args={[{ ...backdrop, uniforms }]} depthTest={false} depthWrite={false} toneMapped={false} />
-      </mesh>
       <Studio />
       <group ref={refs.lean}>
         <group ref={refs.chest}><primitive object={chest.model} /></group>
         <group ref={refs.ext}>
           <group ref={refs.extIn}>
             <primitive object={ext.model} />
-            <sprite ref={refs.glow}><spriteMaterial map={glowMap} transparent opacity={0} depthWrite={false} blending={THREE.AdditiveBlending} toneMapped={false} /></sprite>
           </group>
         </group>
         <group ref={refs.lamp}><group position={[-lamp.centre.x, -lamp.centre.y, -lamp.centre.z]}><primitive object={lamp.model} /></group></group>
@@ -188,7 +146,7 @@ function Scene({ section, active, still, onReady, onFrame }: Props) {
 
 export default function StoryCanvas(props: Props) {
   return (
-    <Canvas dpr={[1, 1.5]} frameloop={props.active ? 'demand' : 'never'} camera={{ fov: 26, near: 1, far: 60 }} gl={{ antialias: true, toneMapping: THREE.NeutralToneMapping, toneMappingExposure: 1.1 }}>
+    <Canvas dpr={[1, 1.5]} frameloop={props.active ? 'demand' : 'never'} camera={{ fov: 26, near: 1, far: 60 }} gl={{ antialias: true, alpha: true, toneMapping: THREE.NeutralToneMapping, toneMappingExposure: 1.1 }}>
       <Suspense fallback={null}><Scene {...props} /></Suspense>
     </Canvas>
   )

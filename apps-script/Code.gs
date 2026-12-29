@@ -1,5 +1,5 @@
 /**
- * Chotto Tech: saves website orders to a Google Sheet and emails the owner.
+ * Chatto Tech: saves website orders to a Google Sheet and emails the owner.
  *
  * SETUP (once, free)
  * 1. Create a Google Sheet. Open Extensions > Apps Script.
@@ -18,7 +18,7 @@ const HEADERS = ['Received', 'Order no.', 'Status', 'Name', 'Phone', 'Ship / del
 
 function setup() {
   getSheet_()
-  MailApp.sendEmail(OWNER_EMAIL, 'Chotto Tech order emails work', 'New website orders will arrive at this address.')
+  MailApp.sendEmail(OWNER_EMAIL, 'Chatto Tech order emails work', 'New website orders will arrive at this address.')
 }
 
 function doGet() {

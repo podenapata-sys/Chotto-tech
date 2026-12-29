@@ -54,7 +54,7 @@ export function ProductViewer({ product, colour, size }: { product: Product & { 
           </div>
         )}
         {status === 'ask' && <button type="button" className="btn btn-light absolute bottom-5 left-5" onClick={() => setStatus('loading')}>{t('viewer.open')}</button>}
-        <p role="status" className="pointer-events-none absolute top-4 left-5 text-sm text-[#cfdde6]">{t(status === 'ready' ? 'viewer.hint' : status === 'failed' ? 'viewer.failed' : status === 'ask' ? 'viewer.slow' : 'viewer.loading')}</p>
+        <p role="status" className="pointer-events-none absolute top-4 left-5 text-sm text-mute">{t(status === 'ready' ? 'viewer.hint' : status === 'failed' ? 'viewer.failed' : status === 'ask' ? 'viewer.slow' : 'viewer.loading')}</p>
       </div>
       {status === 'ready' && (
         <div className="viewer-bar">

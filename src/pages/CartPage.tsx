@@ -62,7 +62,7 @@ export function CartPage() {
 
   const input = (id: Field, label: Key, extra: Record<string, string>, hint?: Key) => (
     <div>
-      <label htmlFor={id} className="mb-1 block font-bold">{t(label)}</label>
+      <label htmlFor={id} className="mb-1 block">{t(label)}</label>
       <input id={id} name={id} className="field" maxLength={120} required aria-invalid={!!errors[id]} aria-describedby={errors[id] ? `${id}-err` : hint ? `${id}-hint` : undefined} {...extra} />
       {errors[id] ? <p id={`${id}-err`} className="mt-1 font-semibold text-[var(--err)]">{t(errors[id])}</p> : hint && <p id={`${id}-hint`} className="mt-1 text-sm text-mute">{t(hint)}</p>}
     </div>
@@ -79,7 +79,7 @@ export function CartPage() {
               <li key={l.key} className="grid grid-cols-[72px_1fr] gap-4 border-b border-line py-5">
                 <img src={l.product.images[0]} alt="" width={72} height={72} className="size-[72px] bg-panel object-contain p-1" />
                 <div>
-                  <h2 className="text-[21px]"><Link to={`/product/${l.slug}`} className="hover:underline">{name}</Link></h2>
+                  <h2 className="text-[18px]"><Link to={`/product/${l.slug}`} className="hover:underline">{name}</Link></h2>
                   <p className="text-sm text-mute">{[l.size, (lang === 'bn' && colour?.label_bn) || l.colour, taka(l.price)].filter(Boolean).join(' · ')}</p>
                   <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
                     <QtyInput qty={l.qty} onChange={(n) => setQty(l.key, n)} label={`${t('product.qty')}: ${name}`} />
@@ -90,21 +90,21 @@ export function CartPage() {
               </li>
             )
           })}</ul>
-          <p className="mt-5 flex items-baseline justify-between font-head text-[30px] font-bold"><span>{t('cart.total')}</span><span data-testid="cart-total">{taka(total)}</span></p>
+          <p className="mt-5 flex items-baseline justify-between text-[25px] font-light"><span>{t('cart.total')}</span><span data-testid="cart-total">{taka(total)}</span></p>
           <p className="text-mute">{t('cart.deliveryNote')}</p>
         </div>
-        <form noValidate onSubmit={submit} className="grid gap-4 bg-panel p-5">
-          <h2 className="text-[28px]">{t('checkout.title')}</h2>
+        <form noValidate onSubmit={submit} className="grid gap-4 border border-line bg-panel p-5">
+          <h2 className="text-[23px]">{t('checkout.title')}</h2>
           {input('name', 'checkout.name', { autoComplete: 'name' })}
           {input('phone', 'checkout.phone', { type: 'tel', inputMode: 'tel', autoComplete: 'tel' }, 'checkout.phoneHint')}
           {input('point', 'checkout.point', {}, 'checkout.pointHint')}
           <fieldset>
-            <legend className="mb-1 font-bold">{t('checkout.payment')}</legend>
+            <legend className="mb-1">{t('checkout.payment')}</legend>
             <div className="grid grid-cols-2 gap-2.5">{(['cod', 'bkash'] as const).map((v) => (
-              <label key={v} className="flex min-h-12 cursor-pointer items-center gap-2.5 border-2 border-line bg-bg px-3 leading-tight font-semibold has-checked:border-orange"><input type="radio" name="payment" value={v} defaultChecked={v === 'cod'} className="size-5 shrink-0 accent-orange" />{t(`checkout.${v}`)}</label>
+              <label key={v} className="flex min-h-12 cursor-pointer items-center gap-2.5 border border-line px-3 leading-tight has-checked:border-orange"><input type="radio" name="payment" value={v} defaultChecked={v === 'cod'} className="size-5 shrink-0 accent-orange" />{t(`checkout.${v}`)}</label>
             ))}</div>
           </fieldset>
-          <div><label htmlFor="note" className="mb-1 block font-bold">{t('checkout.note')}</label><textarea id="note" name="note" rows={3} maxLength={500} className="field" /></div>
+          <div><label htmlFor="note" className="mb-1 block">{t('checkout.note')}</label><textarea id="note" name="note" rows={3} maxLength={500} className="field" /></div>
           <button type="submit" className="btn w-full">{t('checkout.submit')} · {taka(total)}</button>
           <p className="text-center text-sm text-mute">{t('checkout.whatsappNote')}</p>
         </form>

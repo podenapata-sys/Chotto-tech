@@ -16,7 +16,7 @@ export function Home() {
       <Story />
       <section aria-label={t('trust.title')} className="border-b border-line">
         <ul className="wrap grid min-[701px]:grid-cols-2 min-[1101px]:grid-cols-4">
-          {(['trust.1', 'trust.2', 'trust.3', 'trust.4'] as const).map((k) => <li key={k} className="border-line py-4 font-head text-xl leading-snug font-bold not-last:border-b min-[701px]:py-6 min-[1101px]:not-last:border-r min-[1101px]:not-last:border-b-0 min-[1101px]:not-first:pl-6">{t(k)}</li>)}
+          {(['trust.1', 'trust.2', 'trust.3', 'trust.4'] as const).map((k) => <li key={k} className="border-line py-4 text-[17px] not-last:border-b min-[701px]:py-6 min-[1101px]:not-last:border-r min-[1101px]:not-last:border-b-0 min-[1101px]:not-first:pl-6">{t(k)}</li>)}
         </ul>
       </section>
 
@@ -48,7 +48,7 @@ export function Home() {
         <div className="tiles">{list.map((p) => <ProductCard key={p.slug} product={p} />)}</div>
       </section>
 
-      <section className="overflow-hidden bg-panel">
+      <section className="overflow-hidden border-t border-line">
         <div className="wrap grid items-center min-[821px]:grid-cols-[1.1fr_1fr]">
           <div className="pt-12 min-[821px]:py-20">
             <h2 className="section-title">{t('band.title')}</h2>

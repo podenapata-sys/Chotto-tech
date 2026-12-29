@@ -1,4 +1,4 @@
-# Chotto Tech
+# Chatto Tech
 
 Online shop for marine and ship supplies: 3D product viewer, AR on phones, cart, and orders by Google Sheet and WhatsApp. English and Bangla.
 

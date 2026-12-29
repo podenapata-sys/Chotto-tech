@@ -45,7 +45,7 @@ function Tabs({ product }: { product: Product }) {
   return (
     <div className="mt-7">
       <div ref={list} role="tablist" aria-label={t('product.info')} onKeyDown={onKeyDown} className="grid grid-cols-3 border border-line">
-        {names.map((k, i) => <button key={k} id={`tab-${i}`} type="button" role="tab" aria-selected={tab === i} aria-controls="tab-panel" tabIndex={tab === i ? 0 : -1} onClick={() => setTab(i)} className="min-h-12 px-2 font-bold text-mute not-last:border-r border-line aria-selected:bg-ink aria-selected:text-bg">{t(k)}</button>)}
+        {names.map((k, i) => <button key={k} id={`tab-${i}`} type="button" role="tab" aria-selected={tab === i} aria-controls="tab-panel" tabIndex={tab === i ? 0 : -1} onClick={() => setTab(i)} className="min-h-12 px-2 text-mute not-last:border-r border-line aria-selected:text-ink aria-selected:shadow-[inset_0_-2px_var(--color-orange)]">{t(k)}</button>)}
       </div>
       <div id="tab-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} tabIndex={0} className="pt-3.5">
         {tab === 0 && <p>{product[`description_${lang}`]}</p>}
@@ -85,12 +85,12 @@ function ProductView({ product: p }: { product: Product }) {
           {p.is3D && p.images.length > 1 && <div className="mt-3 grid grid-cols-3 gap-2">{p.images.slice(1).map((src, i) => <img key={src} src={src} alt={`${name}, ${t('product.photos', { n: num(i + 1) })}`} loading="lazy" className="aspect-square w-full bg-panel object-contain" />)}</div>}
         </div>
         <div>
-          <h1 className="text-[clamp(38px,4.4vw,58px)]">{name}</h1>
-          <p className="mt-3 font-head text-[34px] leading-tight font-bold" aria-live="polite">{taka(price * qty)} <small className="font-sans text-[15px] font-normal text-mute">{qty > 1 ? `${num(qty)} × ${taka(price)}` : <Unit unit={p.unit} />}</small></p>
-          {p.colours.length > 0 && <fieldset className="mt-5"><legend className="mb-2 font-bold">{t('product.colour')}</legend><div className="flex flex-wrap gap-2.5">{p.colours.map((x, i) => (
+          <h1 className="text-[clamp(30px,3.3vw,44px)] tracking-[-.015em]">{name}</h1>
+          <p className="mt-3 text-[23px] font-light leading-tight" aria-live="polite">{taka(price * qty)} <small className="font-sans text-[15px] font-normal text-mute">{qty > 1 ? `${num(qty)} × ${taka(price)}` : <Unit unit={p.unit} />}</small></p>
+          {p.colours.length > 0 && <fieldset className="mt-5"><legend className="mb-2 text-mute">{t('product.colour')}</legend><div className="flex flex-wrap gap-2.5">{p.colours.map((x, i) => (
             <button key={x.label} type="button" className="pill" aria-pressed={i === colour} onClick={() => setColour(i)}><span aria-hidden="true" className="size-6 border border-black/20" style={{ background: x.hex }} />{(lang === 'bn' && x.label_bn) || x.label}</button>
           ))}</div></fieldset>}
-          {p.sizes.length > 0 && <fieldset className="mt-5"><legend className="mb-2 font-bold">{t('product.size')}</legend><div className="flex flex-wrap gap-2.5">{p.sizes.map((x, i) => (
+          {p.sizes.length > 0 && <fieldset className="mt-5"><legend className="mb-2 text-mute">{t('product.size')}</legend><div className="flex flex-wrap gap-2.5">{p.sizes.map((x, i) => (
             <button key={x.label} type="button" className="pill" aria-pressed={i === size} onClick={() => setSize(i)}>{x.label}</button>
           ))}</div></fieldset>}
           <div className="mt-6 flex flex-wrap gap-3">

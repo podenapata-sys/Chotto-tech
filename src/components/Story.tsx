@@ -91,7 +91,7 @@ export function Story() {
   const live = mode === 'live'
   const lines = (k: Key) => t(k).split('|').map((l, i) => <span key={i} className="block">{l}</span>)
   return (
-    <section ref={section} className={`relative bg-deep text-[#f2f6f8] ${live ? 'h-[480svh]' : ''}`} data-story={mode}>
+    <section ref={section} className={`relative text-ink ${live ? 'h-[480svh]' : ''}`} data-story={mode}>
       <div ref={stage} className="story-stage sticky top-16 h-[calc(100svh-4rem)] min-h-[520px] overflow-hidden">
         <picture><source media="(max-aspect-ratio: 95/100)" srcSet="/story-tall.webp" /><img src="/story-wide.webp" alt={t('story.label')} width={1440} height={836} fetchPriority="high" className={`absolute inset-0 size-full object-cover transition-opacity duration-700 ${live ? 'opacity-0' : ''}`} /></picture>
         {mode !== 'still' && (

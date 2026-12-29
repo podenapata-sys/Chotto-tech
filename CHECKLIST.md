@@ -4,7 +4,8 @@
 - [ ] WhatsApp number: `VITE_WHATSAPP_NUMBER`
 - [ ] Phone, email, address in English and Bangla, map location: `src/config/site.ts`
 - [ ] Products, prices, specs, photos: `src/data/products.json`, `public/products/`. All 12 are samples.
-- [ ] Logo: the flag mark is a stand-in. Header in `src/components/Layout.tsx`, `public/favicon.svg`, share picture `public/og.jpg` (1200 × 630)
+- [ ] Logo: redrawn from a small picture in `src/components/Logo.tsx` and `public/favicon.svg`. Ask the client for the original file (SVG, AI or PDF) and check it. Share picture: `public/og.jpg` (1200 × 630)
+- [ ] Spelling of the name: the logo says CHATTO, the brief said Chotto. The site follows the logo.
 - [ ] Domain: `VITE_SITE_URL`
 - [ ] 3D models: all 12 are samples drawn in code. Their sizes are not the real products' sizes.
 

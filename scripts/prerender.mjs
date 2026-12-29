@@ -17,7 +17,7 @@ for (const path of paths) {
   await writeFile(file, fill(head, html, ` data-path="${path}"`))
 }
 // Shell for /cart and unknown addresses (see the rewrite in vercel.json).
-await writeFile('dist/app.html', fill('<title>Chotto Tech</title>\n    <meta data-seo name="robots" content="noindex">', '', ''))
+await writeFile('dist/app.html', fill('<title>Chatto Tech</title>\n    <meta data-seo name="robots" content="noindex">', '', ''))
 await writeFile('dist/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${paths.map((p) => `  <url><loc>${siteUrl}${p}</loc></url>`).join('\n')}\n</urlset>\n`)
 await writeFile('dist/robots.txt', `User-agent: *\nAllow: /\nDisallow: /cart\n\nSitemap: ${siteUrl}/sitemap.xml\n`)
 await rm('.ssr', { recursive: true })

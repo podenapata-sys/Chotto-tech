@@ -18,7 +18,7 @@ export function Contact() {
       <h1 className="section-title">{t('contact.title')}</h1>
       <p className="mt-2 mb-6 max-w-[36em] text-lg text-mute">{t('contact.sub')}</p>
       <a className="btn" href={wa} target="_blank" rel="noreferrer">{t('contact.chat')}</a>
-      <dl className="mt-12 border-t border-line">{rows.map(([k, v]) => <div key={k} className="grid gap-x-8 border-b border-line py-6 min-[701px]:grid-cols-[1fr_2fr]"><dt className="font-head text-[26px] leading-tight font-bold">{k}</dt><dd className="mt-1">{v}</dd></div>)}</dl>
+      <dl className="mt-12 border-t border-line">{rows.map(([k, v]) => <div key={k} className="grid gap-x-8 border-b border-line py-6 min-[701px]:grid-cols-[1fr_2fr]"><dt className="text-[18px] font-light leading-tight">{k}</dt><dd className="mt-1">{v}</dd></div>)}</dl>
     </div>
   )
 }

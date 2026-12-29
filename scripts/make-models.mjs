@@ -34,9 +34,9 @@ const softRing = (R, a, b, from = 0, arc = PI * 2, n = 2.7) => sweep(Math.ceil(a
 })
 
 const MAT = { // hex, metalness, roughness, clearcoat
-  Orange: ['#ff5a1f', 0, 0.38, 0.5], Red: ['#c4161c', 0, 0.32, 0.8], White: ['#eef1f2', 0, 0.4, 0.3], Steel: ['#cdd6dc', 0.72, 0.36, 0], Dark: ['#14191d', 0, 0.55, 0],
+  Orange: ['#f05f2b', 0, 0.38, 0.5], Red: ['#c4161c', 0, 0.32, 0.8], White: ['#eef1f2', 0, 0.4, 0.3], Steel: ['#cdd6dc', 0.72, 0.36, 0], Dark: ['#4b545d', 0, 0.42, 0.25],
   Reflect: ['#dfe6ea', 0.5, 0.25, 0], Rope: ['#d9c08c', 0, 0.85, 0], Cream: ['#e9dcc0', 0, 0.8, 0], Paper: ['#d9b979', 0, 0.85, 0], Brass: ['#c99a4e', 1, 0.3, 0],
-  Sea: ['#0f4468', 0.1, 0.4, 0.5], Glow: ['#fff1cf', 0, 0.3, 0], Glass: ['#cfe3ee', 0.1, 0.08, 1], Fibre: ['#2f7a63', 0, 0.75, 0], Gauge: ['#3f9b56', 0, 0.4, 0], Webbing: ['#1c2a35', 0, 0.8, 0], Hull: ['#dfe5e8', 0.05, 0.38, 0.6], Tray: ['#26343f', 0, 0.9, 0],
+  Sea: ['#4a5663', 0.15, 0.45, 0.3], Glow: ['#fff1cf', 0, 0.3, 0], Glass: ['#cfe3ee', 0.1, 0.08, 1], Fibre: ['#2f7a63', 0, 0.75, 0], Gauge: ['#3f9b56', 0, 0.4, 0], Webbing: ['#2b323a', 0, 0.8, 0], Hull: ['#dfe5e8', 0.05, 0.38, 0.6], Tray: ['#20262d', 0, 0.9, 0],
 }
 
 const io = new NodeIO().registerExtensions([KHRDracoMeshCompression, KHRMaterialsClearcoat])

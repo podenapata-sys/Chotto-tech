@@ -1,6 +1,6 @@
 // PLACEHOLDERS: replace everything marked "your ..." before launch (see CHECKLIST.md).
 export const site = {
-  name: 'Chotto Tech',
+  name: 'Chatto Tech',
   /** Shows the "preview site" bar. Set to false once the real products and prices are in. */
   demoMode: true,
   phone: '', // e.g. '+8801XXXXXXXXX'
